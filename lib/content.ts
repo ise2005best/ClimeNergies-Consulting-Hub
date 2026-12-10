@@ -546,6 +546,28 @@ export const founderIntro = [
 /** Every issue of The ClimeNergies Digest, newest first. Covers are the first page of each PDF. */
 export const digests = [
   {
+    issue: "Issue No. 8",
+    date: "November 2026",
+    // DRAFT TITLE AND EXCERPT: drawn from the issue's headline and top stories; needs client sign-off.
+    title:
+      "November 2026: Dangote's IPO Draws ₦5.85 Trillion as COP31 Collapses Without a Deal.",
+    excerpt:
+      "The ClimeNergies Digest Monthly News Roundup. Nigerians bid ₦5.85 trillion for Dangote Refinery shares, ExxonMobil takes a $4bn FID offshore Angola, and COP31 becomes the first climate summit to end without a deal since Copenhagen in 2009.",
+    cover: "/assets/blog/covers/digest-2026-11.jpg",
+    href: "/assets/blog/ClimeNergies Digest Nov 2026.pdf",
+  },
+  {
+    issue: "Issue No. 7",
+    date: "October 2026",
+    // DRAFT TITLE AND EXCERPT: drawn from the issue's top stories; needs client sign-off.
+    title:
+      "October 2026: Three More Oil Majors Hand Nigerian Assets to Local Operators as Brent Tops $113.",
+    excerpt:
+      "The ClimeNergies Digest Monthly News Roundup. Shell, TotalEnergies and Eni sell to Nigerian buyers, the Green Climate Fund approves a record $1.97bn, and Hormuz attacks drive Brent up 13.6% in October.",
+    cover: "/assets/blog/covers/digest-2026-10.jpg",
+    href: "/assets/blog/ClimeNergies Digest Oct 2026.pdf",
+  },
+  {
     issue: "Issue No. 6",
     date: "September 2026",
     // DRAFT TITLE AND EXCERPT: drawn from the issue's top stories; needs client sign-off.
@@ -618,7 +640,7 @@ const digestFor = (date: string) => {
 
 /** The three cards in the "Insights & Perspective" section. They show the same covers as the blog page. */
 export const insights = [
+  digestFor("November 2026"),
+  digestFor("October 2026"),
   digestFor("September 2026"),
-  digestFor("August 2026"),
-  digestFor("July 2026"),
 ];
